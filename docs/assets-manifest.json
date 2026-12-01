@@ -1,0 +1,2695 @@
+{
+  "generated_at": "2026-12-02",
+  "sample": {
+    "path": "X99鸡血一键制作工具V3.exe",
+    "sha256": "53a8620d96ac70e94569b3e0faa170a6860b7f5a3d8932cf9727f138fb7a674c",
+    "bytes": 19484672,
+    "format": "PE32",
+    "machine": "i386 (x86)",
+    "image_base": "0x400000",
+    "product": "X99鸡血一键制作工具",
+    "company": "图拉丁GJ",
+    "file_version": "3.0.0.0",
+    "compiler": "易语言 (EPL) 静态编译，VC++ 运行时",
+    "gui_title": "X99一键鸡血BIOS制作工具V2__快B抖搜索:图拉丁GJ"
+  },
+  "outer_sections": [
+    {
+      "name": ".text",
+      "va": "0x1000",
+      "raw": "0x1000",
+      "raw_size": "0xC1000"
+    },
+    {
+      "name": ".rdata",
+      "va": "0xC2000",
+      "raw": "0xC2000",
+      "raw_size": "0x11B1000"
+    },
+    {
+      "name": ".data",
+      "va": "0x1273000",
+      "raw": "0x1273000",
+      "raw_size": "0x18000"
+    },
+    {
+      "name": ".rsrc",
+      "va": "0x12CA000",
+      "raw": "0x128B000",
+      "raw_size": "0xA000"
+    }
+  ],
+  "embedded_blobs": [
+    {
+      "name": "MMTool_5.07.exe",
+      "purpose": "AMI MMTool GUI（PE32 i386）",
+      "pointer_va": "0x4C5769",
+      "file_offset": "0xC5769",
+      "blob_length": 16019456,
+      "blob_sha256": "51a85a663b1cb819508e48fd650180e6c79afd06fb458dd1357508fd9578fc23",
+      "prefix": {
+        "magic": "4d5a9000",
+        "declared_length": 3
+      }
+    },
+    {
+      "name": "FFS.zip",
+      "purpose": "单路档位 FFS 包（XFModV3，19 档）",
+      "pointer_va": "0x140C77C",
+      "file_offset": "0x100C77C",
+      "blob_length": 16390,
+      "blob_sha256": "6d6f3f64fb7489a0cdf7631235af51808f53c80cab847d25ffd908cd3039dcd9",
+      "prefix": {
+        "magic": "01000000",
+        "declared_length": 16382
+      },
+      "zip_offset": "0x100C784",
+      "zip_length": 16382,
+      "zip_sha256": "a7fd8025335ae7a62e142283d0a223d173d3ffe6b303d3fa352e9e07edbd25c6",
+      "entries": [
+        {
+          "name": "E5-55.ffs",
+          "size": 3146,
+          "sha256": "4cf0d07fc5399f1d315f2734763785068dbfd21f07958ed0b22e7f7704855d6a",
+          "ffs": {
+            "guid": "D5CDD625-9F03-4311-93C6-943F3FBC78C1",
+            "type": "0x07",
+            "size": 3146,
+            "sections": [
+              {
+                "type": "0x10",
+                "size": 3076,
+                "offset": 24
+              },
+              {
+                "type": "0x15",
+                "size": 32,
+                "offset": 3100
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 3132
+              }
+            ],
+            "version": [
+              "X",
+              "F",
+              "M",
+              "o",
+              "d",
+              "V",
+              "3",
+              "-",
+              "5",
+              "5",
+              "D",
+              "x",
+              "e"
+            ],
+            "ui": [
+              "1",
+              ".",
+              "0"
+            ],
+            "driver": "XFModV3",
+            "param": {
+              "offset_ffs": "0x8CD",
+              "value": "0xF8E00000",
+              "vid12": "0xF8E"
+            }
+          }
+        },
+        {
+          "name": "E5-60.ffs",
+          "size": 3146,
+          "sha256": "7a5f89d0b62b2c7501650dc1d248102b71f2cd87fe0a4596fdb3cb068713b5d5",
+          "ffs": {
+            "guid": "925ED047-C6E1-442E-A312-8F99A89C8623",
+            "type": "0x07",
+            "size": 3146,
+            "sections": [
+              {
+                "type": "0x10",
+                "size": 3076,
+                "offset": 24
+              },
+              {
+                "type": "0x15",
+                "size": 32,
+                "offset": 3100
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 3132
+              }
+            ],
+            "version": [
+              "X",
+              "F",
+              "M",
+              "o",
+              "d",
+              "V",
+              "3",
+              "-",
+              "6",
+              "0",
+              "D",
+              "x",
+              "e"
+            ],
+            "ui": [
+              "1",
+              ".",
+              "0"
+            ],
+            "driver": "XFModV3",
+            "param": {
+              "offset_ffs": "0x8CD",
+              "value": "0xF8400000",
+              "vid12": "0xF84"
+            }
+          }
+        },
+        {
+          "name": "E5-65.ffs",
+          "size": 3146,
+          "sha256": "6ee87b8c389cf3e5a37060894da1bee3f40dd40a47b402e4a4bbcedea09651e3",
+          "ffs": {
+            "guid": "0B4E1291-AD7E-4AD3-A4DC-BEA5F9BBBD13",
+            "type": "0x07",
+            "size": 3146,
+            "sections": [
+              {
+                "type": "0x10",
+                "size": 3076,
+                "offset": 24
+              },
+              {
+                "type": "0x15",
+                "size": 32,
+                "offset": 3100
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 3132
+              }
+            ],
+            "version": [
+              "X",
+              "F",
+              "M",
+              "o",
+              "d",
+              "V",
+              "3",
+              "-",
+              "6",
+              "5",
+              "D",
+              "x",
+              "e"
+            ],
+            "ui": [
+              "1",
+              ".",
+              "0"
+            ],
+            "driver": "XFModV3",
+            "param": {
+              "offset_ffs": "0x8CD",
+              "value": "0xF7A00000",
+              "vid12": "0xF7A"
+            }
+          }
+        },
+        {
+          "name": "E5-70.ffs",
+          "size": 3146,
+          "sha256": "1e0dfefd75317e17eae2d2bee4e455e687afaee3716c753bd7f0d4d02c811e0b",
+          "ffs": {
+            "guid": "90BCA9A8-1B84-4F10-B0D9-AC4C60FFBD2D",
+            "type": "0x07",
+            "size": 3146,
+            "sections": [
+              {
+                "type": "0x10",
+                "size": 3076,
+                "offset": 24
+              },
+              {
+                "type": "0x15",
+                "size": 32,
+                "offset": 3100
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 3132
+              }
+            ],
+            "version": [
+              "X",
+              "F",
+              "M",
+              "o",
+              "d",
+              "V",
+              "3",
+              "-",
+              "7",
+              "0",
+              "D",
+              "x",
+              "e"
+            ],
+            "ui": [
+              "1",
+              ".",
+              "0"
+            ],
+            "driver": "XFModV3",
+            "param": {
+              "offset_ffs": "0x8CD",
+              "value": "0xF7000000",
+              "vid12": "0xF70"
+            }
+          }
+        },
+        {
+          "name": "E5-75.ffs",
+          "size": 3146,
+          "sha256": "c91561b4f32300315258f5d3eef03824c748f4859c989a6115e26867c0f8f7f0",
+          "ffs": {
+            "guid": "24F8C7D3-1240-41AA-B8E1-B1B1101BC871",
+            "type": "0x07",
+            "size": 3146,
+            "sections": [
+              {
+                "type": "0x10",
+                "size": 3076,
+                "offset": 24
+              },
+              {
+                "type": "0x15",
+                "size": 32,
+                "offset": 3100
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 3132
+              }
+            ],
+            "version": [
+              "X",
+              "F",
+              "M",
+              "o",
+              "d",
+              "V",
+              "3",
+              "-",
+              "7",
+              "5",
+              "D",
+              "x",
+              "e"
+            ],
+            "ui": [
+              "1",
+              ".",
+              "0"
+            ],
+            "driver": "XFModV3",
+            "param": {
+              "offset_ffs": "0x8CD",
+              "value": "0xF6600000",
+              "vid12": "0xF66"
+            }
+          }
+        },
+        {
+          "name": "E5-80.ffs",
+          "size": 2746,
+          "sha256": "d38619bf2b53901ed77c0f64c13ee6ca3525beb70e040bf5a1a62c9db37a235a",
+          "ffs": {
+            "guid": "E7DF4CFA-9E2E-4232-B86C-C44467A4AB20",
+            "type": "0x07",
+            "size": 2746,
+            "sections": [
+              {
+                "type": "0x13",
+                "size": 94,
+                "offset": 24
+              },
+              {
+                "type": "0x10",
+                "size": 2564,
+                "offset": 120
+              },
+              {
+                "type": "0x15",
+                "size": 46,
+                "offset": 2684
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 2732
+              }
+            ],
+            "version": [
+              "S",
+              "e",
+              "r",
+              "8",
+              "9",
+              "8",
+              "9",
+              "_",
+              "D",
+              "X",
+              "E",
+              "T",
+              "u",
+              "r",
+              "b",
+              "o",
+              "H",
+              "a",
+              "c",
+              "k"
+            ],
+            "ui": [
+              "0",
+              ".",
+              "9"
+            ],
+            "driver": "Ser8989-DXETurboHack",
+            "param": {
+              "offset_ffs": "0x38B",
+              "value": "0xF5C00000",
+              "vid12": "0xF5C"
+            }
+          }
+        },
+        {
+          "name": "E5-85.ffs",
+          "size": 3146,
+          "sha256": "686cbd3415cd644949af3927080470261a5b40bfc135fa0349948170460a6f64",
+          "ffs": {
+            "guid": "59EF2BCC-8BA8-4544-A438-97A735183BE8",
+            "type": "0x07",
+            "size": 3146,
+            "sections": [
+              {
+                "type": "0x10",
+                "size": 3076,
+                "offset": 24
+              },
+              {
+                "type": "0x15",
+                "size": 32,
+                "offset": 3100
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 3132
+              }
+            ],
+            "version": [
+              "X",
+              "F",
+              "M",
+              "o",
+              "d",
+              "V",
+              "3",
+              "-",
+              "8",
+              "5",
+              "D",
+              "x",
+              "e"
+            ],
+            "ui": [
+              "1",
+              ".",
+              "0"
+            ],
+            "driver": "XFModV3",
+            "param": {
+              "offset_ffs": "0x8CD",
+              "value": "0xF5000000",
+              "vid12": "0xF50"
+            }
+          }
+        },
+        {
+          "name": "E5-90.ffs",
+          "size": 3146,
+          "sha256": "5429d13a399625c1e8a4c05a92e13f47355954a3ed6f95d9aadee7bb9f0d7b16",
+          "ffs": {
+            "guid": "98BDFF7E-E223-4762-9F42-4636B4973791",
+            "type": "0x07",
+            "size": 3146,
+            "sections": [
+              {
+                "type": "0x10",
+                "size": 3076,
+                "offset": 24
+              },
+              {
+                "type": "0x15",
+                "size": 32,
+                "offset": 3100
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 3132
+              }
+            ],
+            "version": [
+              "X",
+              "F",
+              "M",
+              "o",
+              "d",
+              "V",
+              "3",
+              "-",
+              "9",
+              "0",
+              "D",
+              "x",
+              "e"
+            ],
+            "ui": [
+              "1",
+              ".",
+              "0"
+            ],
+            "driver": "XFModV3",
+            "param": {
+              "offset_ffs": "0x8CD",
+              "value": "0xF4600000",
+              "vid12": "0xF46"
+            }
+          }
+        },
+        {
+          "name": "E5-95.ffs",
+          "size": 3146,
+          "sha256": "56a16b2ce5d9e165703b5fd148eb5c7b43e26a4cf4e7886a821c04ebe97ce5d4",
+          "ffs": {
+            "guid": "6E82E428-F584-468C-BF40-E2E2BD8FB1E3",
+            "type": "0x07",
+            "size": 3146,
+            "sections": [
+              {
+                "type": "0x10",
+                "size": 3076,
+                "offset": 24
+              },
+              {
+                "type": "0x15",
+                "size": 32,
+                "offset": 3100
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 3132
+              }
+            ],
+            "version": [
+              "X",
+              "F",
+              "M",
+              "o",
+              "d",
+              "V",
+              "3",
+              "-",
+              "9",
+              "5",
+              "D",
+              "x",
+              "e"
+            ],
+            "ui": [
+              "1",
+              ".",
+              "0"
+            ],
+            "driver": "XFModV3",
+            "param": {
+              "offset_ffs": "0x8CD",
+              "value": "0xF3C00000",
+              "vid12": "0xF3C"
+            }
+          }
+        },
+        {
+          "name": "E5-100.ffs",
+          "size": 3150,
+          "sha256": "13a89d1028f42428ac1e5665eb680f5ce6bf3a464a32389e1579eec0615fe92a",
+          "ffs": {
+            "guid": "895843A8-E713-478E-9614-FF57275260E2",
+            "type": "0x07",
+            "size": 3150,
+            "sections": [
+              {
+                "type": "0x10",
+                "size": 3076,
+                "offset": 24
+              },
+              {
+                "type": "0x15",
+                "size": 34,
+                "offset": 3100
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 3136
+              }
+            ],
+            "version": [
+              "X",
+              "F",
+              "M",
+              "o",
+              "d",
+              "V",
+              "3",
+              "-",
+              "1",
+              "0",
+              "0",
+              "D",
+              "x",
+              "e"
+            ],
+            "ui": [
+              "1",
+              ".",
+              "0"
+            ],
+            "driver": "XFModV3",
+            "param": {
+              "offset_ffs": "0x8CD",
+              "value": "0xF3200000",
+              "vid12": "0xF32"
+            }
+          }
+        },
+        {
+          "name": "E5-105.ffs",
+          "size": 3150,
+          "sha256": "62d83e1d913489e494d9b787969e3a7c20a73eb8e0915ad073388f4c16d704e3",
+          "ffs": {
+            "guid": "25D7677F-D9CB-407A-9200-535B4CF745E2",
+            "type": "0x07",
+            "size": 3150,
+            "sections": [
+              {
+                "type": "0x10",
+                "size": 3076,
+                "offset": 24
+              },
+              {
+                "type": "0x15",
+                "size": 34,
+                "offset": 3100
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 3136
+              }
+            ],
+            "version": [
+              "X",
+              "F",
+              "M",
+              "o",
+              "d",
+              "V",
+              "3",
+              "-",
+              "1",
+              "0",
+              "5",
+              "D",
+              "x",
+              "e"
+            ],
+            "ui": [
+              "1",
+              ".",
+              "0"
+            ],
+            "driver": "XFModV3",
+            "param": {
+              "offset_ffs": "0x8CD",
+              "value": "0xF2800000",
+              "vid12": "0xF28"
+            }
+          }
+        },
+        {
+          "name": "E5-110.ffs",
+          "size": 3150,
+          "sha256": "5a54d320fc2188a3648acc7e4b2d9a481b046df427492eaea2a3bbc49008a0df",
+          "ffs": {
+            "guid": "BDDC19B1-1F2C-4DF1-BF6D-0D53424FE2BD",
+            "type": "0x07",
+            "size": 3150,
+            "sections": [
+              {
+                "type": "0x10",
+                "size": 3076,
+                "offset": 24
+              },
+              {
+                "type": "0x15",
+                "size": 34,
+                "offset": 3100
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 3136
+              }
+            ],
+            "version": [
+              "X",
+              "F",
+              "M",
+              "o",
+              "d",
+              "V",
+              "3",
+              "-",
+              "1",
+              "1",
+              "0",
+              "D",
+              "x",
+              "e"
+            ],
+            "ui": [
+              "1",
+              ".",
+              "0"
+            ],
+            "driver": "XFModV3",
+            "param": {
+              "offset_ffs": "0x8CD",
+              "value": "0xF1E00000",
+              "vid12": "0xF1E"
+            }
+          }
+        },
+        {
+          "name": "E5-20.ffs",
+          "size": 3146,
+          "sha256": "e5851a1f7a27da8efab05617371f997d95a3772628ae100fc573afc408833feb",
+          "ffs": {
+            "guid": "1F072916-2C41-4626-8093-627CD38A331B",
+            "type": "0x07",
+            "size": 3146,
+            "sections": [
+              {
+                "type": "0x10",
+                "size": 3076,
+                "offset": 24
+              },
+              {
+                "type": "0x15",
+                "size": 32,
+                "offset": 3100
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 3132
+              }
+            ],
+            "version": [
+              "X",
+              "F",
+              "M",
+              "o",
+              "d",
+              "V",
+              "3",
+              "-",
+              "2",
+              "0",
+              "D",
+              "x",
+              "e"
+            ],
+            "ui": [
+              "1",
+              ".",
+              "0"
+            ],
+            "driver": "XFModV3",
+            "param": {
+              "offset_ffs": "0x8CD",
+              "value": "0xFD600000",
+              "vid12": "0xFD6"
+            }
+          }
+        },
+        {
+          "name": "E5-25.ffs",
+          "size": 3146,
+          "sha256": "e2ee347c2a5952d48be3fe138f157065d2ee33ec626f951502a77bfb9ddef4bd",
+          "ffs": {
+            "guid": "DA9E8B61-918A-449B-9CC9-AB15AB46DE4D",
+            "type": "0x07",
+            "size": 3146,
+            "sections": [
+              {
+                "type": "0x10",
+                "size": 3076,
+                "offset": 24
+              },
+              {
+                "type": "0x15",
+                "size": 32,
+                "offset": 3100
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 3132
+              }
+            ],
+            "version": [
+              "X",
+              "F",
+              "M",
+              "o",
+              "d",
+              "V",
+              "3",
+              "-",
+              "2",
+              "5",
+              "D",
+              "x",
+              "e"
+            ],
+            "ui": [
+              "1",
+              ".",
+              "0"
+            ],
+            "driver": "XFModV3",
+            "param": {
+              "offset_ffs": "0x8CD",
+              "value": "0xFCC00000",
+              "vid12": "0xFCC"
+            }
+          }
+        },
+        {
+          "name": "E5-30.ffs",
+          "size": 3146,
+          "sha256": "4f4da2a9c6cf826dc55270d432d8ab3f55bf6ccfe2bea098caf35054302ffd3f",
+          "ffs": {
+            "guid": "0579402D-8431-4D10-A1F3-52C8EDE9EB1B",
+            "type": "0x07",
+            "size": 3146,
+            "sections": [
+              {
+                "type": "0x10",
+                "size": 3076,
+                "offset": 24
+              },
+              {
+                "type": "0x15",
+                "size": 32,
+                "offset": 3100
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 3132
+              }
+            ],
+            "version": [
+              "X",
+              "F",
+              "M",
+              "o",
+              "d",
+              "V",
+              "3",
+              "-",
+              "3",
+              "0",
+              "D",
+              "x",
+              "e"
+            ],
+            "ui": [
+              "1",
+              ".",
+              "0"
+            ],
+            "driver": "XFModV3",
+            "param": {
+              "offset_ffs": "0x8CD",
+              "value": "0xFC200000",
+              "vid12": "0xFC2"
+            }
+          }
+        },
+        {
+          "name": "E5-35.ffs",
+          "size": 3146,
+          "sha256": "f35eef22d9764dd9ed6943583a1b0ccbfa3435cc203ef68dfe4247b69f81150b",
+          "ffs": {
+            "guid": "E9C16FB1-E9E1-4530-B6B0-BE4BA5860F99",
+            "type": "0x07",
+            "size": 3146,
+            "sections": [
+              {
+                "type": "0x10",
+                "size": 3076,
+                "offset": 24
+              },
+              {
+                "type": "0x15",
+                "size": 32,
+                "offset": 3100
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 3132
+              }
+            ],
+            "version": [
+              "X",
+              "F",
+              "M",
+              "o",
+              "d",
+              "V",
+              "3",
+              "-",
+              "3",
+              "5",
+              "D",
+              "x",
+              "e"
+            ],
+            "ui": [
+              "1",
+              ".",
+              "0"
+            ],
+            "driver": "XFModV3",
+            "param": {
+              "offset_ffs": "0x8CD",
+              "value": "0xFB800000",
+              "vid12": "0xFB8"
+            }
+          }
+        },
+        {
+          "name": "E5-40.ffs",
+          "size": 3146,
+          "sha256": "46e3c94a9c7387ed681652bc4ec1c48fb742ff8ccf3bd428f711af5eb0772119",
+          "ffs": {
+            "guid": "FC8E5428-862F-4062-9888-A0B4DCE3022A",
+            "type": "0x07",
+            "size": 3146,
+            "sections": [
+              {
+                "type": "0x10",
+                "size": 3076,
+                "offset": 24
+              },
+              {
+                "type": "0x15",
+                "size": 32,
+                "offset": 3100
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 3132
+              }
+            ],
+            "version": [
+              "X",
+              "F",
+              "M",
+              "o",
+              "d",
+              "V",
+              "3",
+              "-",
+              "4",
+              "0",
+              "D",
+              "x",
+              "e"
+            ],
+            "ui": [
+              "1",
+              ".",
+              "0"
+            ],
+            "driver": "XFModV3",
+            "param": {
+              "offset_ffs": "0x8CD",
+              "value": "0xFAE00000",
+              "vid12": "0xFAE"
+            }
+          }
+        },
+        {
+          "name": "E5-45.ffs",
+          "size": 3146,
+          "sha256": "7ec490fc7398f2455512eac753dc089e298fdf3267aea395d8b154a0fe928f6a",
+          "ffs": {
+            "guid": "E6D5E9DE-29D3-47B4-A699-7F235F0AEBEA",
+            "type": "0x07",
+            "size": 3146,
+            "sections": [
+              {
+                "type": "0x10",
+                "size": 3076,
+                "offset": 24
+              },
+              {
+                "type": "0x15",
+                "size": 32,
+                "offset": 3100
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 3132
+              }
+            ],
+            "version": [
+              "X",
+              "F",
+              "M",
+              "o",
+              "d",
+              "V",
+              "3",
+              "-",
+              "4",
+              "5",
+              "D",
+              "x",
+              "e"
+            ],
+            "ui": [
+              "1",
+              ".",
+              "0"
+            ],
+            "driver": "XFModV3",
+            "param": {
+              "offset_ffs": "0x8CD",
+              "value": "0xFA200000",
+              "vid12": "0xFA2"
+            }
+          }
+        },
+        {
+          "name": "E5-50.ffs",
+          "size": 3146,
+          "sha256": "bf3954e0f9c27b88f1594e75c47bd5aaa4e93c481ca07b2f5951ce5d2f03daed",
+          "ffs": {
+            "guid": "092AFDF9-B467-46E8-B217-621B91DD3D74",
+            "type": "0x07",
+            "size": 3146,
+            "sections": [
+              {
+                "type": "0x10",
+                "size": 3076,
+                "offset": 24
+              },
+              {
+                "type": "0x15",
+                "size": 32,
+                "offset": 3100
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 3132
+              }
+            ],
+            "version": [
+              "X",
+              "F",
+              "M",
+              "o",
+              "d",
+              "V",
+              "3",
+              "-",
+              "5",
+              "0",
+              "D",
+              "x",
+              "e"
+            ],
+            "ui": [
+              "1",
+              ".",
+              "0"
+            ],
+            "driver": "XFModV3",
+            "param": {
+              "offset_ffs": "0x8CD",
+              "value": "0xF9800000",
+              "vid12": "0xF98"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "S3.zip",
+      "purpose": "S3 Turbo 工具包",
+      "pointer_va": "0x141078D",
+      "file_offset": "0x101078D",
+      "blob_length": 446394,
+      "blob_sha256": "afdb07e0732886a9ded206041a7b9f516356db271c9f92f75a2ae62f27ce0a19",
+      "prefix": {
+        "magic": "01000000",
+        "declared_length": 446386
+      },
+      "zip_offset": "0x1010795",
+      "zip_length": 446386,
+      "zip_sha256": "ca3c2c6bc4e9e07429d7ef356663a8c9f2143e7ccfb3806fc5ed1f676dd2aaa9",
+      "entries": [
+        {
+          "name": "s3/DXETurboHack/ser8989_DXETurboHack.ffs",
+          "size": 2746,
+          "sha256": "cd3d57ded3b5033b0bbf9fa4b8889aeeef5a10bd27b34a54ff3b5bb5ba5917c6",
+          "ffs": {
+            "guid": "E7DF4CFA-9E2E-4232-B86C-C44467A4AB20",
+            "type": "0x07",
+            "size": 2746,
+            "sections": [
+              {
+                "type": "0x13",
+                "size": 94,
+                "offset": 24
+              },
+              {
+                "type": "0x10",
+                "size": 2564,
+                "offset": 120
+              },
+              {
+                "type": "0x15",
+                "size": 46,
+                "offset": 2684
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 2732
+              }
+            ],
+            "version": [
+              "S",
+              "e",
+              "r",
+              "8",
+              "9",
+              "8",
+              "9",
+              "_",
+              "D",
+              "X",
+              "E",
+              "T",
+              "u",
+              "r",
+              "b",
+              "o",
+              "H",
+              "a",
+              "c",
+              "k"
+            ],
+            "ui": [
+              "0",
+              ".",
+              "9"
+            ],
+            "driver": "Ser8989-DXETurboHack",
+            "param": {
+              "offset_ffs": "0x38B",
+              "value": "0x00000000",
+              "vid12": "0x0"
+            }
+          }
+        },
+        {
+          "name": "s3/error.log",
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "name": "s3/fparts.txt",
+          "size": 9290,
+          "sha256": "bdfa0e3bcb17185892978d563055ae3e3f2cb3548b080cc7ef78e06b92363c96"
+        },
+        {
+          "name": "s3/fptw64.exe",
+          "size": 1325016,
+          "sha256": "b7e942e903f5f6bba84c3e9294edc8cc097c1173ca249a41a4cca1ab9e15a697"
+        },
+        {
+          "name": "s3/idrvdll32e.DLL",
+          "size": 61952,
+          "sha256": "65a34921ede066338d9717ddfa134b54294bb81509d40061d2f4bc441fc392c5"
+        },
+        {
+          "name": "s3/pmxdll32e.DLL",
+          "size": 114176,
+          "sha256": "1882c65036142fee6b89042e2b7bf383aaa8e151b65942f5b74c03ab5cc4e5f9"
+        },
+        {
+          "name": "s3/RAWTurboHack/ser8989_RAWTurboHack.ffs",
+          "size": 118,
+          "sha256": "8fd3c9e8f630737efe55a01e54439e27a4ce0da4d79c4bfbfb251f2c7441ad0a",
+          "ffs": {
+            "guid": "0150B966-0000-B866-0000-E0FA66BA1102",
+            "type": "0x90",
+            "size": 47206,
+            "sections": [],
+            "version": null,
+            "ui": null,
+            "driver": "unknown"
+          }
+        },
+        {
+          "name": "s3/S3TurboTool.exe",
+          "size": 358912,
+          "sha256": "eaeacd165cf83cb0659bc711d2d6031ae5d2b56843bc721a263f8b0f91993363"
+        }
+      ]
+    },
+    {
+      "name": "slFFS.zip",
+      "purpose": "ser8989 偶数档 FFS 包（旧版/未使用）",
+      "pointer_va": "0x147D751",
+      "file_offset": "0x107D751",
+      "blob_length": 12887,
+      "blob_sha256": "0f86fd5b7e3ab842527185dc2c91930b48c23e2203436333f70200e5f3dd3105",
+      "prefix": {
+        "magic": "01000000",
+        "declared_length": 12879
+      },
+      "zip_offset": "0x107D759",
+      "zip_length": 12879,
+      "zip_sha256": "77f7554af03ac9d4c3f14984ca8b4dfa3a7adfd17a7353610902363df4047284",
+      "entries": [
+        {
+          "name": "slffs/E5-100.ffs",
+          "size": 2746,
+          "sha256": "4123f3c3f43d7dcab02f7397853455d57a64287e87ea65e71241178a9cc95788",
+          "ffs": {
+            "guid": "E7DF4CFA-9E2E-4232-B86C-C44467A4AB20",
+            "type": "0x07",
+            "size": 2746,
+            "sections": [
+              {
+                "type": "0x13",
+                "size": 94,
+                "offset": 24
+              },
+              {
+                "type": "0x10",
+                "size": 2564,
+                "offset": 120
+              },
+              {
+                "type": "0x15",
+                "size": 46,
+                "offset": 2684
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 2732
+              }
+            ],
+            "version": [
+              "S",
+              "e",
+              "r",
+              "8",
+              "9",
+              "8",
+              "9",
+              "_",
+              "D",
+              "X",
+              "E",
+              "T",
+              "u",
+              "r",
+              "b",
+              "o",
+              "H",
+              "a",
+              "c",
+              "k"
+            ],
+            "ui": [
+              "0",
+              ".",
+              "9"
+            ],
+            "driver": "Ser8989-DXETurboHack",
+            "param": {
+              "offset_ffs": "0x38B",
+              "value": "0xF3200000",
+              "vid12": "0xF32"
+            }
+          }
+        },
+        {
+          "name": "slffs/E5-110.ffs",
+          "size": 2746,
+          "sha256": "e36bf680748dfe9f9eda0dd0df5d0ad87d3d77360d74df4a28fbc334493130b5",
+          "ffs": {
+            "guid": "E7DF4CFA-9E2E-4232-B86C-C44467A4AB20",
+            "type": "0x07",
+            "size": 2746,
+            "sections": [
+              {
+                "type": "0x13",
+                "size": 94,
+                "offset": 24
+              },
+              {
+                "type": "0x10",
+                "size": 2564,
+                "offset": 120
+              },
+              {
+                "type": "0x15",
+                "size": 46,
+                "offset": 2684
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 2732
+              }
+            ],
+            "version": [
+              "S",
+              "e",
+              "r",
+              "8",
+              "9",
+              "8",
+              "9",
+              "_",
+              "D",
+              "X",
+              "E",
+              "T",
+              "u",
+              "r",
+              "b",
+              "o",
+              "H",
+              "a",
+              "c",
+              "k"
+            ],
+            "ui": [
+              "0",
+              ".",
+              "9"
+            ],
+            "driver": "Ser8989-DXETurboHack",
+            "param": {
+              "offset_ffs": "0x38B",
+              "value": "0xF1E00000",
+              "vid12": "0xF1E"
+            }
+          }
+        },
+        {
+          "name": "slffs/E5-20.ffs",
+          "size": 2746,
+          "sha256": "c91e44e368ebe72f647cd4ea57b4f7edba6509805bedf00594e39c885690277a",
+          "ffs": {
+            "guid": "E7DF4CFA-9E2E-4232-B86C-C44467A4AB20",
+            "type": "0x07",
+            "size": 2746,
+            "sections": [
+              {
+                "type": "0x13",
+                "size": 94,
+                "offset": 24
+              },
+              {
+                "type": "0x10",
+                "size": 2564,
+                "offset": 120
+              },
+              {
+                "type": "0x15",
+                "size": 46,
+                "offset": 2684
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 2732
+              }
+            ],
+            "version": [
+              "S",
+              "e",
+              "r",
+              "8",
+              "9",
+              "8",
+              "9",
+              "_",
+              "D",
+              "X",
+              "E",
+              "T",
+              "u",
+              "r",
+              "b",
+              "o",
+              "H",
+              "a",
+              "c",
+              "k"
+            ],
+            "ui": [
+              "0",
+              ".",
+              "9"
+            ],
+            "driver": "Ser8989-DXETurboHack",
+            "param": {
+              "offset_ffs": "0x38B",
+              "value": "0xFD600000",
+              "vid12": "0xFD6"
+            }
+          }
+        },
+        {
+          "name": "slffs/E5-30.ffs",
+          "size": 2746,
+          "sha256": "4f448826cb9c54c22e7ace994ad3c8503fcc9a30fba57a7c9ebaaede86157410",
+          "ffs": {
+            "guid": "E7DF4CFA-9E2E-4232-B86C-C44467A4AB20",
+            "type": "0x07",
+            "size": 2746,
+            "sections": [
+              {
+                "type": "0x13",
+                "size": 94,
+                "offset": 24
+              },
+              {
+                "type": "0x10",
+                "size": 2564,
+                "offset": 120
+              },
+              {
+                "type": "0x15",
+                "size": 46,
+                "offset": 2684
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 2732
+              }
+            ],
+            "version": [
+              "S",
+              "e",
+              "r",
+              "8",
+              "9",
+              "8",
+              "9",
+              "_",
+              "D",
+              "X",
+              "E",
+              "T",
+              "u",
+              "r",
+              "b",
+              "o",
+              "H",
+              "a",
+              "c",
+              "k"
+            ],
+            "ui": [
+              "0",
+              ".",
+              "9"
+            ],
+            "driver": "Ser8989-DXETurboHack",
+            "param": {
+              "offset_ffs": "0x38B",
+              "value": "0xFC200000",
+              "vid12": "0xFC2"
+            }
+          }
+        },
+        {
+          "name": "slffs/E5-40.ffs",
+          "size": 2746,
+          "sha256": "1613c887b0cc6097345a9ad90c6e1c06427a057a1ffb6c0e78adb9d8bc06f018",
+          "ffs": {
+            "guid": "E7DF4CFA-9E2E-4232-B86C-C44467A4AB20",
+            "type": "0x07",
+            "size": 2746,
+            "sections": [
+              {
+                "type": "0x13",
+                "size": 94,
+                "offset": 24
+              },
+              {
+                "type": "0x10",
+                "size": 2564,
+                "offset": 120
+              },
+              {
+                "type": "0x15",
+                "size": 46,
+                "offset": 2684
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 2732
+              }
+            ],
+            "version": [
+              "S",
+              "e",
+              "r",
+              "8",
+              "9",
+              "8",
+              "9",
+              "_",
+              "D",
+              "X",
+              "E",
+              "T",
+              "u",
+              "r",
+              "b",
+              "o",
+              "H",
+              "a",
+              "c",
+              "k"
+            ],
+            "ui": [
+              "0",
+              ".",
+              "9"
+            ],
+            "driver": "Ser8989-DXETurboHack",
+            "param": {
+              "offset_ffs": "0x38B",
+              "value": "0xFAE00000",
+              "vid12": "0xFAE"
+            }
+          }
+        },
+        {
+          "name": "slffs/E5-50.ffs",
+          "size": 2746,
+          "sha256": "258bdc2491b489819cc927ad883f6087967f7d10aab189f2ff1ac3f91d3dfa40",
+          "ffs": {
+            "guid": "E7DF4CFA-9E2E-4232-B86C-C44467A4AB20",
+            "type": "0x07",
+            "size": 2746,
+            "sections": [
+              {
+                "type": "0x13",
+                "size": 94,
+                "offset": 24
+              },
+              {
+                "type": "0x10",
+                "size": 2564,
+                "offset": 120
+              },
+              {
+                "type": "0x15",
+                "size": 46,
+                "offset": 2684
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 2732
+              }
+            ],
+            "version": [
+              "S",
+              "e",
+              "r",
+              "8",
+              "9",
+              "8",
+              "9",
+              "_",
+              "D",
+              "X",
+              "E",
+              "T",
+              "u",
+              "r",
+              "b",
+              "o",
+              "H",
+              "a",
+              "c",
+              "k"
+            ],
+            "ui": [
+              "0",
+              ".",
+              "9"
+            ],
+            "driver": "Ser8989-DXETurboHack",
+            "param": {
+              "offset_ffs": "0x38B",
+              "value": "0xF9800000",
+              "vid12": "0xF98"
+            }
+          }
+        },
+        {
+          "name": "slffs/E5-60.ffs",
+          "size": 2746,
+          "sha256": "0059e970c0cbcf137b7d3681212210be628d50a5906727ee1f891c3e7253f002",
+          "ffs": {
+            "guid": "E7DF4CFA-9E2E-4232-B86C-C44467A4AB20",
+            "type": "0x07",
+            "size": 2746,
+            "sections": [
+              {
+                "type": "0x13",
+                "size": 94,
+                "offset": 24
+              },
+              {
+                "type": "0x10",
+                "size": 2564,
+                "offset": 120
+              },
+              {
+                "type": "0x15",
+                "size": 46,
+                "offset": 2684
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 2732
+              }
+            ],
+            "version": [
+              "S",
+              "e",
+              "r",
+              "8",
+              "9",
+              "8",
+              "9",
+              "_",
+              "D",
+              "X",
+              "E",
+              "T",
+              "u",
+              "r",
+              "b",
+              "o",
+              "H",
+              "a",
+              "c",
+              "k"
+            ],
+            "ui": [
+              "0",
+              ".",
+              "9"
+            ],
+            "driver": "Ser8989-DXETurboHack",
+            "param": {
+              "offset_ffs": "0x38B",
+              "value": "0xF8400000",
+              "vid12": "0xF84"
+            }
+          }
+        },
+        {
+          "name": "slffs/E5-70.ffs",
+          "size": 2746,
+          "sha256": "8362f706375eacc45f9618231122bc7879256dbd6907e89ea6bce1901901e70e",
+          "ffs": {
+            "guid": "E7DF4CFA-9E2E-4232-B86C-C44467A4AB20",
+            "type": "0x07",
+            "size": 2746,
+            "sections": [
+              {
+                "type": "0x13",
+                "size": 94,
+                "offset": 24
+              },
+              {
+                "type": "0x10",
+                "size": 2564,
+                "offset": 120
+              },
+              {
+                "type": "0x15",
+                "size": 46,
+                "offset": 2684
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 2732
+              }
+            ],
+            "version": [
+              "S",
+              "e",
+              "r",
+              "8",
+              "9",
+              "8",
+              "9",
+              "_",
+              "D",
+              "X",
+              "E",
+              "T",
+              "u",
+              "r",
+              "b",
+              "o",
+              "H",
+              "a",
+              "c",
+              "k"
+            ],
+            "ui": [
+              "0",
+              ".",
+              "9"
+            ],
+            "driver": "Ser8989-DXETurboHack",
+            "param": {
+              "offset_ffs": "0x38B",
+              "value": "0xF7000000",
+              "vid12": "0xF70"
+            }
+          }
+        },
+        {
+          "name": "slffs/E5-80.ffs",
+          "size": 2746,
+          "sha256": "737485d5a3539aebbae16db5ffc6f67c8e68aa28bf43e6c1f19258e6ca72555f",
+          "ffs": {
+            "guid": "E7DF4CFA-9E2E-4232-B86C-C44467A4AB20",
+            "type": "0x07",
+            "size": 2746,
+            "sections": [
+              {
+                "type": "0x13",
+                "size": 94,
+                "offset": 24
+              },
+              {
+                "type": "0x10",
+                "size": 2564,
+                "offset": 120
+              },
+              {
+                "type": "0x15",
+                "size": 46,
+                "offset": 2684
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 2732
+              }
+            ],
+            "version": [
+              "S",
+              "e",
+              "r",
+              "8",
+              "9",
+              "8",
+              "9",
+              "_",
+              "D",
+              "X",
+              "E",
+              "T",
+              "u",
+              "r",
+              "b",
+              "o",
+              "H",
+              "a",
+              "c",
+              "k"
+            ],
+            "ui": [
+              "0",
+              ".",
+              "9"
+            ],
+            "driver": "Ser8989-DXETurboHack",
+            "param": {
+              "offset_ffs": "0x38B",
+              "value": "0xF5C00000",
+              "vid12": "0xF5C"
+            }
+          }
+        },
+        {
+          "name": "slffs/E5-90.ffs",
+          "size": 2746,
+          "sha256": "660563a2c3d0d6524b4b330c4fd2608619e39790ef7b0b5dba5099f55b13648b",
+          "ffs": {
+            "guid": "E7DF4CFA-9E2E-4232-B86C-C44467A4AB20",
+            "type": "0x07",
+            "size": 2746,
+            "sections": [
+              {
+                "type": "0x13",
+                "size": 94,
+                "offset": 24
+              },
+              {
+                "type": "0x10",
+                "size": 2564,
+                "offset": 120
+              },
+              {
+                "type": "0x15",
+                "size": 46,
+                "offset": 2684
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 2732
+              }
+            ],
+            "version": [
+              "S",
+              "e",
+              "r",
+              "8",
+              "9",
+              "8",
+              "9",
+              "_",
+              "D",
+              "X",
+              "E",
+              "T",
+              "u",
+              "r",
+              "b",
+              "o",
+              "H",
+              "a",
+              "c",
+              "k"
+            ],
+            "ui": [
+              "0",
+              ".",
+              "9"
+            ],
+            "driver": "Ser8989-DXETurboHack",
+            "param": {
+              "offset_ffs": "0x38B",
+              "value": "0xF4600000",
+              "vid12": "0xF46"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "slqpFFS.zip",
+      "purpose": "ser8989 偶数档 FFS 包（双路实际使用）",
+      "pointer_va": "0x14809B5",
+      "file_offset": "0x10809B5",
+      "blob_length": 12926,
+      "blob_sha256": "36ae7e4a8b4cc10105aedd677243d3fcc06075ddacd9f2b59ebdf438ad952675",
+      "prefix": {
+        "magic": "01000000",
+        "declared_length": 12918
+      },
+      "zip_offset": "0x10809BD",
+      "zip_length": 12918,
+      "zip_sha256": "19e25b808ea40b4fe34ba366b1ba187750cf4417bc0109ed7164cd12f43d9732",
+      "entries": [
+        {
+          "name": "slqpffs/E5-100.ffs",
+          "size": 2746,
+          "sha256": "5b630f8afa3f6f1739374ead41f77313210c412451221426f40dfec0808f1a8b",
+          "ffs": {
+            "guid": "E7DF4CFA-9E2E-4232-B86C-C44467A4AB20",
+            "type": "0x07",
+            "size": 2746,
+            "sections": [
+              {
+                "type": "0x13",
+                "size": 94,
+                "offset": 24
+              },
+              {
+                "type": "0x10",
+                "size": 2564,
+                "offset": 120
+              },
+              {
+                "type": "0x15",
+                "size": 46,
+                "offset": 2684
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 2732
+              }
+            ],
+            "version": [
+              "S",
+              "e",
+              "r",
+              "8",
+              "9",
+              "8",
+              "9",
+              "_",
+              "D",
+              "X",
+              "E",
+              "T",
+              "u",
+              "r",
+              "b",
+              "o",
+              "H",
+              "a",
+              "c",
+              "k"
+            ],
+            "ui": [
+              "0",
+              ".",
+              "9"
+            ],
+            "driver": "Ser8989-DXETurboHack",
+            "param": {
+              "offset_ffs": "0x38B",
+              "value": "0xF3200000",
+              "vid12": "0xF32"
+            }
+          }
+        },
+        {
+          "name": "slqpffs/E5-110.ffs",
+          "size": 2746,
+          "sha256": "677691f90ae81b8312525e7055c3ec5214a56d4e867a6aef930c6cce6dc2088f",
+          "ffs": {
+            "guid": "E7DF4CFA-9E2E-4232-B86C-C44467A4AB20",
+            "type": "0x07",
+            "size": 2746,
+            "sections": [
+              {
+                "type": "0x13",
+                "size": 94,
+                "offset": 24
+              },
+              {
+                "type": "0x10",
+                "size": 2564,
+                "offset": 120
+              },
+              {
+                "type": "0x15",
+                "size": 46,
+                "offset": 2684
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 2732
+              }
+            ],
+            "version": [
+              "S",
+              "e",
+              "r",
+              "8",
+              "9",
+              "8",
+              "9",
+              "_",
+              "D",
+              "X",
+              "E",
+              "T",
+              "u",
+              "r",
+              "b",
+              "o",
+              "H",
+              "a",
+              "c",
+              "k"
+            ],
+            "ui": [
+              "0",
+              ".",
+              "9"
+            ],
+            "driver": "Ser8989-DXETurboHack",
+            "param": {
+              "offset_ffs": "0x38B",
+              "value": "0xF1E00000",
+              "vid12": "0xF1E"
+            }
+          }
+        },
+        {
+          "name": "slqpffs/E5-20.ffs",
+          "size": 2746,
+          "sha256": "b1375d31714c177a55d81af5209c387cfb7d55e6d649d907973cea590884bf86",
+          "ffs": {
+            "guid": "E7DF4CFA-9E2E-4232-B86C-C44467A4AB20",
+            "type": "0x07",
+            "size": 2746,
+            "sections": [
+              {
+                "type": "0x13",
+                "size": 94,
+                "offset": 24
+              },
+              {
+                "type": "0x10",
+                "size": 2564,
+                "offset": 120
+              },
+              {
+                "type": "0x15",
+                "size": 46,
+                "offset": 2684
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 2732
+              }
+            ],
+            "version": [
+              "S",
+              "e",
+              "r",
+              "8",
+              "9",
+              "8",
+              "9",
+              "_",
+              "D",
+              "X",
+              "E",
+              "T",
+              "u",
+              "r",
+              "b",
+              "o",
+              "H",
+              "a",
+              "c",
+              "k"
+            ],
+            "ui": [
+              "0",
+              ".",
+              "9"
+            ],
+            "driver": "Ser8989-DXETurboHack",
+            "param": {
+              "offset_ffs": "0x38B",
+              "value": "0xFD600000",
+              "vid12": "0xFD6"
+            }
+          }
+        },
+        {
+          "name": "slqpffs/E5-30.ffs",
+          "size": 2746,
+          "sha256": "a4c5a50ed1657b0ebce0bc82252bd33d0efb6be5a3da3e311a87243960943215",
+          "ffs": {
+            "guid": "E7DF4CFA-9E2E-4232-B86C-C44467A4AB20",
+            "type": "0x07",
+            "size": 2746,
+            "sections": [
+              {
+                "type": "0x13",
+                "size": 94,
+                "offset": 24
+              },
+              {
+                "type": "0x10",
+                "size": 2564,
+                "offset": 120
+              },
+              {
+                "type": "0x15",
+                "size": 46,
+                "offset": 2684
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 2732
+              }
+            ],
+            "version": [
+              "S",
+              "e",
+              "r",
+              "8",
+              "9",
+              "8",
+              "9",
+              "_",
+              "D",
+              "X",
+              "E",
+              "T",
+              "u",
+              "r",
+              "b",
+              "o",
+              "H",
+              "a",
+              "c",
+              "k"
+            ],
+            "ui": [
+              "0",
+              ".",
+              "9"
+            ],
+            "driver": "Ser8989-DXETurboHack",
+            "param": {
+              "offset_ffs": "0x38B",
+              "value": "0xFC200000",
+              "vid12": "0xFC2"
+            }
+          }
+        },
+        {
+          "name": "slqpffs/E5-40.ffs",
+          "size": 2746,
+          "sha256": "45b5eb97457013ccc41d84bba85b1c2e15406891a0741e1e7a91b1b36ae73603",
+          "ffs": {
+            "guid": "E7DF4CFA-9E2E-4232-B86C-C44467A4AB20",
+            "type": "0x07",
+            "size": 2746,
+            "sections": [
+              {
+                "type": "0x13",
+                "size": 94,
+                "offset": 24
+              },
+              {
+                "type": "0x10",
+                "size": 2564,
+                "offset": 120
+              },
+              {
+                "type": "0x15",
+                "size": 46,
+                "offset": 2684
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 2732
+              }
+            ],
+            "version": [
+              "S",
+              "e",
+              "r",
+              "8",
+              "9",
+              "8",
+              "9",
+              "_",
+              "D",
+              "X",
+              "E",
+              "T",
+              "u",
+              "r",
+              "b",
+              "o",
+              "H",
+              "a",
+              "c",
+              "k"
+            ],
+            "ui": [
+              "0",
+              ".",
+              "9"
+            ],
+            "driver": "Ser8989-DXETurboHack",
+            "param": {
+              "offset_ffs": "0x38B",
+              "value": "0xFAE00000",
+              "vid12": "0xFAE"
+            }
+          }
+        },
+        {
+          "name": "slqpffs/E5-50.ffs",
+          "size": 2746,
+          "sha256": "11cd49b36a77581d2c92e7a53175da4b7e09f14f08537161f5903244f8e6aa4e",
+          "ffs": {
+            "guid": "E7DF4CFA-9E2E-4232-B86C-C44467A4AB20",
+            "type": "0x07",
+            "size": 2746,
+            "sections": [
+              {
+                "type": "0x13",
+                "size": 94,
+                "offset": 24
+              },
+              {
+                "type": "0x10",
+                "size": 2564,
+                "offset": 120
+              },
+              {
+                "type": "0x15",
+                "size": 46,
+                "offset": 2684
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 2732
+              }
+            ],
+            "version": [
+              "S",
+              "e",
+              "r",
+              "8",
+              "9",
+              "8",
+              "9",
+              "_",
+              "D",
+              "X",
+              "E",
+              "T",
+              "u",
+              "r",
+              "b",
+              "o",
+              "H",
+              "a",
+              "c",
+              "k"
+            ],
+            "ui": [
+              "0",
+              ".",
+              "9"
+            ],
+            "driver": "Ser8989-DXETurboHack",
+            "param": {
+              "offset_ffs": "0x38B",
+              "value": "0xF9800000",
+              "vid12": "0xF98"
+            }
+          }
+        },
+        {
+          "name": "slqpffs/E5-60.ffs",
+          "size": 2746,
+          "sha256": "bb521c9e0e45a905c7ee4da2f499c77f5c2001dde311d8422f29daf4b42948c4",
+          "ffs": {
+            "guid": "E7DF4CFA-9E2E-4232-B86C-C44467A4AB20",
+            "type": "0x07",
+            "size": 2746,
+            "sections": [
+              {
+                "type": "0x13",
+                "size": 94,
+                "offset": 24
+              },
+              {
+                "type": "0x10",
+                "size": 2564,
+                "offset": 120
+              },
+              {
+                "type": "0x15",
+                "size": 46,
+                "offset": 2684
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 2732
+              }
+            ],
+            "version": [
+              "S",
+              "e",
+              "r",
+              "8",
+              "9",
+              "8",
+              "9",
+              "_",
+              "D",
+              "X",
+              "E",
+              "T",
+              "u",
+              "r",
+              "b",
+              "o",
+              "H",
+              "a",
+              "c",
+              "k"
+            ],
+            "ui": [
+              "0",
+              ".",
+              "9"
+            ],
+            "driver": "Ser8989-DXETurboHack",
+            "param": {
+              "offset_ffs": "0x38B",
+              "value": "0xF8400000",
+              "vid12": "0xF84"
+            }
+          }
+        },
+        {
+          "name": "slqpffs/E5-70.ffs",
+          "size": 2746,
+          "sha256": "464da1dff85ab59f71f0e879586ade40bc4a4fc9ab501d766b70e08bbaa0196c",
+          "ffs": {
+            "guid": "E7DF4CFA-9E2E-4232-B86C-C44467A4AB20",
+            "type": "0x07",
+            "size": 2746,
+            "sections": [
+              {
+                "type": "0x13",
+                "size": 94,
+                "offset": 24
+              },
+              {
+                "type": "0x10",
+                "size": 2564,
+                "offset": 120
+              },
+              {
+                "type": "0x15",
+                "size": 46,
+                "offset": 2684
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 2732
+              }
+            ],
+            "version": [
+              "S",
+              "e",
+              "r",
+              "8",
+              "9",
+              "8",
+              "9",
+              "_",
+              "D",
+              "X",
+              "E",
+              "T",
+              "u",
+              "r",
+              "b",
+              "o",
+              "H",
+              "a",
+              "c",
+              "k"
+            ],
+            "ui": [
+              "0",
+              ".",
+              "9"
+            ],
+            "driver": "Ser8989-DXETurboHack",
+            "param": {
+              "offset_ffs": "0x38B",
+              "value": "0xF7000000",
+              "vid12": "0xF70"
+            }
+          }
+        },
+        {
+          "name": "slqpffs/E5-80.ffs",
+          "size": 2746,
+          "sha256": "85538964a05bc884e0070ba430f409b5720a9067d148dd1375d03570bc1ea901",
+          "ffs": {
+            "guid": "E7DF4CFA-9E2E-4232-B86C-C44467A4AB20",
+            "type": "0x07",
+            "size": 2746,
+            "sections": [
+              {
+                "type": "0x13",
+                "size": 94,
+                "offset": 24
+              },
+              {
+                "type": "0x10",
+                "size": 2564,
+                "offset": 120
+              },
+              {
+                "type": "0x15",
+                "size": 46,
+                "offset": 2684
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 2732
+              }
+            ],
+            "version": [
+              "S",
+              "e",
+              "r",
+              "8",
+              "9",
+              "8",
+              "9",
+              "_",
+              "D",
+              "X",
+              "E",
+              "T",
+              "u",
+              "r",
+              "b",
+              "o",
+              "H",
+              "a",
+              "c",
+              "k"
+            ],
+            "ui": [
+              "0",
+              ".",
+              "9"
+            ],
+            "driver": "Ser8989-DXETurboHack",
+            "param": {
+              "offset_ffs": "0x38B",
+              "value": "0xF5C00000",
+              "vid12": "0xF5C"
+            }
+          }
+        },
+        {
+          "name": "slqpffs/E5-90.ffs",
+          "size": 2746,
+          "sha256": "36a1a3a3b750b798801ccd9c7f50100bc6ef7285b880e891351dce51c3b38118",
+          "ffs": {
+            "guid": "E7DF4CFA-9E2E-4232-B86C-C44467A4AB20",
+            "type": "0x07",
+            "size": 2746,
+            "sections": [
+              {
+                "type": "0x13",
+                "size": 94,
+                "offset": 24
+              },
+              {
+                "type": "0x10",
+                "size": 2564,
+                "offset": 120
+              },
+              {
+                "type": "0x15",
+                "size": 46,
+                "offset": 2684
+              },
+              {
+                "type": "0x14",
+                "size": 14,
+                "offset": 2732
+              }
+            ],
+            "version": [
+              "S",
+              "e",
+              "r",
+              "8",
+              "9",
+              "8",
+              "9",
+              "_",
+              "D",
+              "X",
+              "E",
+              "T",
+              "u",
+              "r",
+              "b",
+              "o",
+              "H",
+              "a",
+              "c",
+              "k"
+            ],
+            "ui": [
+              "0",
+              ".",
+              "9"
+            ],
+            "driver": "Ser8989-DXETurboHack",
+            "param": {
+              "offset_ffs": "0x38B",
+              "value": "0xF4600000",
+              "vid12": "0xF46"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "afuwin.zip",
+      "purpose": "AFUWIN 刷写工具包",
+      "pointer_va": "0x1483C42",
+      "file_offset": "0x1083C42",
+      "blob_length": 1843627,
+      "blob_sha256": "0e48fb746a8f798c5d5e8d1b01adc66deb1bcfdd0ae099b78144ef2aa3546f9d",
+      "prefix": {
+        "magic": "01000000",
+        "declared_length": 1843619
+      },
+      "zip_offset": "0x1083C4A",
+      "zip_length": 1843619,
+      "zip_sha256": "d3d906930ac4cb3e9164543294bd477d7e8a2fcc635c7bb5a8450480fa50feb1",
+      "entries": [
+        {
+          "name": "AfuWin64/AFUWINGUI.EXE",
+          "size": 729200,
+          "sha256": "a6dca2aff93bc3ea5c19a83509b1a2838c5a034e7e044a7e29348a3d1c6a4a2d"
+        },
+        {
+          "name": "AfuWin64/AFUWINGUI.txt",
+          "size": 1099,
+          "sha256": "618621516d6d559141ef4eca806da26dd5cc71a52fbdc1860db712194e0bc1b2"
+        },
+        {
+          "name": "AfuWin64/AFUWINGUIx64.EXE",
+          "size": 803952,
+          "sha256": "dbf79d08853b989e4665e584cf917daca1ae2d5c1c7b222dfcf659aa048c1c8e"
+        },
+        {
+          "name": "AfuWin64/AFUWINx64.EXE",
+          "size": 370800,
+          "sha256": "764cf38bcce43be376614aed553e02054d71725d9f1f499cec7189671a66ca75"
+        },
+        {
+          "name": "AfuWin64/AFUWINx64.txt",
+          "size": 1104,
+          "sha256": "ba92bde5c4f2d472269310b6555f32d63513fd36853bcdf9bc8b939733a33e26"
+        },
+        {
+          "name": "AfuWin64/amifldrv64.sys",
+          "size": 15640,
+          "sha256": "26ba58c9af9c8a7aebf222f491f786daa0626be44d34f170fea3623d92828e63"
+        },
+        {
+          "name": "AfuWin64/AMI_Aptio_AFU_User_Guide_NDA.pdf",
+          "size": 1194285,
+          "sha256": "4d6235200cd0d29d6cb2fbd4a6661b040686ef7c8c853f24e712beb4bb9ed59f"
+        },
+        {
+          "name": "AfuWin64/readme.txt",
+          "size": 4370,
+          "sha256": "b3e1e6364ecf03d54de686a3e0112aaf9e24d36f0e11c8ca5ab59581b7392a28"
+        },
+        {
+          "name": "AfuWin64/readme_afuwin.txt",
+          "size": 900,
+          "sha256": "6b8cdc656a91449dbf39f4c5e5f9c60d345b36e19ef79e5ecc0f75cd478323fc"
+        }
+      ]
+    }
+  ],
+  "mmtool": {
+    "file_version": "5.2.0.24",
+    "product": "MMTool Application (BETA)",
+    "company": "American Megatrends, Inc.",
+    "original_filename": "MMTool.EXE",
+    "note": "其 .rsrc 约 12.9MB，内含 EDK II GenFds / cx_Freeze Python 2.7 包（139 个 .pyc），属于 MMTool 自带工具链"
+  },
+  "paths": {
+    "extract_root": "C:\\",
+    "mmtool": "C:\\MMTool_5.07.exe",
+    "ffs_dir": "C:\\FFS\\",
+    "dual_ffs_dir": "C:\\slqpFFS\\",
+    "legacy_ffs_dir": "C:\\slFFS\\",
+    "s3_tool": "C:\\s3\\S3TurboTool.exe",
+    "afuwin_dir": "C:\\afuwin64\\",
+    "tutorial_url": "https://www.bilibili.com/video/BV1Tw4m1k7Nn/"
+  },
+  "status_strings": [
+    "请选择原厂BIOS文件,可在官网或者下方提取",
+    "别一打开就点单路制作,起码先提取BIOS添加进来再点,小哥哥！",
+    "正在打开MMT工具...",
+    "正在打开加载原BIOS文件...",
+    "正在加载降压文件...",
+    "正在添加降压文件...",
+    "正在删除指定微码...",
+    "鸡血制作完成，请编辑保存地址...",
+    "保存成功，请谨慎刷入方可...",
+    "一键鸡血成功，鸡血BIOS已保存，请大胆刷机",
+    "该BIOS是已鸡血BIOS，无法继续，无法自行解决可找微信aaayoz帮忙解决...",
+    "双路目前只有整数降压数值，请重新选择"
+  ],
+  "ffs_patch_tables": {
+    "ser8989_dual": {
+      "guid": "E7DF4CFA-9E2E-4232-B86C-C44467A4AB20",
+      "encoding": "mov dword ptr [rip+..], 0x??600000 的最高字节",
+      "map": {
+        "20": "0xFD",
+        "30": "0xFC",
+        "40": "0xFA",
+        "50": "0xF9",
+        "60": "0xF8",
+        "70": "0xF7",
+        "80": "0xF5",
+        "90": "0xF4",
+        "100": "0xF3",
+        "110": "0xF1"
+      }
+    },
+    "xfmodv3_single": {
+      "encoding": "mov eax, imm32 定点常数（PE+0x8B1），高 12 位与低 20 位小数共同表示电压",
+      "map": {
+        "20": "0xFD600000",
+        "25": "0xFCC00000",
+        "30": "0xFC200000",
+        "35": "0xFB800000",
+        "40": "0xFAE00000",
+        "45": "0xFA200000",
+        "50": "0xF9800000",
+        "55": "0xF8E00000",
+        "60": "0xF8400000",
+        "65": "0xF7A00000",
+        "70": "0xF7000000",
+        "75": "0xF6600000",
+        "80": "0xF5C00000(推算，包内缺失)",
+        "85": "0xF5000000",
+        "90": "0xF4600000",
+        "95": "0xF3C00000",
+        "100": "0xF3200000",
+        "105": "0xF2800000",
+        "110": "0xF1E00000"
+      }
+    }
+  },
+  "notes": [
+    "FFS.zip 中 E5-80.ffs 实际为 ser8989 驱动（2746 字节），与其余 18 个 XFModV3 文件不一致。",
+    "slFFS.zip 与 slqpFFS.zip 仅 4 字节不同；实际双路流程使用 C:\\slqpFFS\\，slFFS 未被任何流程引用。",
+    "所有档位 FFS 的 GUID 在原始 ROM 中均不存在，因此采用插入（Insert）而非替换。"
+  ]
+}

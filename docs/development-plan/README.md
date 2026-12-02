@@ -15,16 +15,31 @@
 | M8 | [测试与质量门禁](./modules/08-testing.md) | 单元、集成、回归、mock、CI |
 | M9 | [打包与发布](./modules/09-packaging.md) | Windows 打包、第三方工具自备、许可 |
 
-## 依赖顺序
+## 已确认的实施顺序
+
+用户已确认采用方案 C：
+- M0 完成最小工程基础后，M2-A（外部工具 CLI 可行性验证）与 M1-A（Figma/UI POC）并行。
+- M1-A 使用 Mock Service，不依赖真实工具；模拟工具状态、进度、日志、取消和失败。
+- 两个 POC 评审通过后，M2-B（正式工具适配器）与 M1-B（PySide6 GUI）分别实现。
+- 领域、安全、验证模块完成后，再由 M4 集成真实工作流。
+
+## 模块依赖关系
 
 ```text
-M0 ──┬──> M1
-     ├──> M2 ──> M3 ──┐
-     └──> M5 ──> M6 ──┼──> M4 ──> M7
-                      └──> M8 ──> M9
+                         +--> M2-A --> M2-B --+
+M0 (foundation) ---------+                    +--> M4 (workflow integration)
+                         +--> M1-A --> M1-B --+
+                              Figma POC
+                              Mock Service
+
+M3 (presets/assets) ---+
+M5 (safety workspace) -+--> M6 (verification) --> M4
+M7 (microcode policy) is separately gated
+M8 (tests/quality) starts in M0 and grows with every module
+M9 (packaging) starts with an early packaging spike, finalized after M8
 ```
 
-M4 依赖 M2 的 MMTool CLI 验证结果。若 CLI 不可靠，暂停 M4 并提交技术变更审阅，不得自动退回 GUI 按键模拟。
+M4 依赖 M2-A 的 CLI 验证结果。若 CLI 不可靠，暂停相关制作自动化并提交技术变更审阅，不得自动退回 GUI 按键模拟。
 
 ## 通用开发约定
 

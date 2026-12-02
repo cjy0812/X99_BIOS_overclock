@@ -79,7 +79,7 @@ User-provided external tools and firmware files
 | 配置 | TOML | tomllib 读取；写入方案需另行选定 |
 | 日志 | logging | 文件日志 + UI 信号转发 |
 | 测试 | pytest | 单元、集成、回归分层 |
-| 代码质量 | Ruff | lint + format，规则与忽略项在 M0 锁定 |
+| 代码质量 | Ruff | `ruff check` + `ruff format --check`；行宽 100；规则 E4/E7/E9/F/I/UP/B |
 | 依赖 | uv | 锁文件入库 |
 | 打包 | PyInstaller、Nuitka、PyInstaller-compatible alternatives 与 pyside6-deploy 进行原型比较 | 不预设编译方案，见 M9 商讨项 |
 
@@ -131,7 +131,7 @@ MMTool CLI 帮助文本有静态证据，实际命令行为尚未证实。先做
 
 ## 9. 测试总则
 
-- PR 通过 Ruff lint/format check、类型检查（若纳入）、pytest 和构建检查。
+- PR 必须通过 `ruff check .`、`ruff format --check .`、pytest 和构建检查；类型检查暂不纳入首期门禁，后续单独评估。
 - 单元测试使用合成输入与 mock 外部进程。
 - 集成测试使用用户合法持有的 ROM 和自备工具；真实 ROM 不默认上传公开 CI。
 - 不执行真实 BIOS 刷写测试。

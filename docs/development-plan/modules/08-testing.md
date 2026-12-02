@@ -20,7 +20,7 @@ tests/
 4. 建立负面样本：空/截断文件、错误哈希、缺失载荷、重复模块提示、工具版本不符、输出无效。
 5. golden fixture 固定已验证 MMTool CLI 输出，注明工具版本和采集环境。
 6. 回归安全行为：输入不变、不覆盖输出、微码默认保留、刷写命令不可达。
-7. CI 运行 lint/type check（M0 锁定工具）、pytest 和打包 smoke test。
+7. CI 执行 `ruff check .`、`ruff format --check .`、pytest 和打包 smoke test。类型检查暂不纳入首期门禁，后续单独评估。
 8. CI 不调用 AFUWIN/FPT，不执行 SPI Flash 写入。
 
 ## 验收

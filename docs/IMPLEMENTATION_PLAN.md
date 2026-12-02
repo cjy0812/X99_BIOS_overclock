@@ -1,6 +1,6 @@
 # X99 BIOS Tool 重构开发总计划
 
-> 状态：供审阅（Review Required）｜版本：1.0｜日期：2026-12-02
+> 状态：供审阅（Review Required）｜版本：1.1｜日期：2026-12-02
 > 本 PR 仅新增开发规划，不创建应用代码、不修改现有逆向材料、不合并 PR。
 
 ## 1. 项目目标与已确认决策
@@ -15,6 +15,8 @@
 | 外观 / 布局 / 开发方式 | Modern / Professional（左导航+右工作区）/ Mixed（Qt Designer+Python） |
 | BIOS 处理 | Reuse：首期复用外部工具，不重写 UEFI/FV/FFS 引擎 |
 | 长期目标 | Maintain：模块化、可测试、可替换 |
+| UI 前期开发 | Mock Service，模拟工具状态、进度、日志和结果 |
+| 开发顺序 | C：M2-A 工具可行性验证与 M1-A Figma/UI POC 并行；再分别完成 M2-B 适配器与 M1-B GUI |
 | 合并策略 | 人工审阅与 CI 通过后才合并 |
 
 ## 2. 证据基线与事实边界
@@ -71,14 +73,15 @@ User-provided external tools and firmware files
 |---|---|---|
 | Runtime | Python，建议 3.11+，最终以兼容性验证锁定 | pathlib、类型标注、dataclass |
 | GUI | PySide6 + Qt Widgets | 首期不采用 QML |
-| UI 设计 | Qt Designer + Python | .ui 只放布局，业务逻辑放 Python |
+| UI 设计 | Figma POC + Qt Designer + Python | Figma 用于交互/视觉验证；.ui 保存布局，业务逻辑放 Python |
 | 外部进程 | QProcess | 异步 stdout/stderr、退出码、超时、取消 |
 | 后台任务 | QThreadPool / QRunnable | 哈希/扫描等任务；外部程序优先 QProcess |
 | 配置 | TOML | tomllib 读取；写入方案需另行选定 |
 | 日志 | logging | 文件日志 + UI 信号转发 |
 | 测试 | pytest | 单元、集成、回归分层 |
+| 代码质量 | Ruff | lint + format，规则与忽略项在 M0 锁定 |
 | 依赖 | uv | 锁文件入库 |
-| 打包 | PyInstaller 与 pyside6-deploy 原型比较 | 验证后再决定 |
+| 打包 | PyInstaller、Nuitka、PyInstaller-compatible alternatives 与 pyside6-deploy 进行原型比较 | 不预设编译方案，见 M9 商讨项 |
 
 ## 6. 工程硬约束
 
@@ -107,21 +110,28 @@ User-provided external tools and firmware files
 ### 外部工具
 MMTool CLI 帮助文本有静态证据，实际命令行为尚未证实。先做隔离环境验证，再实现正式 Adapter。
 
-## 8. 里程碑
+## 8. 开发顺序与里程碑
 
-- P0 规划审阅：本 PR。
-- P1 工程骨架：M0。
-- P2 工具 CLI 验证：M2；验证通过前不启用制作工作流。
-- P3 只读工作流：M1、M3、M5、M6，完成 UI、工具检查、ROM inspect/dry-run。
-- P4 输出制作：M4，仅在 P2/P3 通过后启用。
-- P5 微码策略：M7，单独审阅，默认保留。
-- P6 质量与发布：M8、M9。
+采用已确认的 C 顺序：**M2-A 与 M1-A 并行，随后 M2-B 与 M1-B 分别落地，再集成**。
+
+1. P0 规划审阅：确认本计划、模块和工程约束。
+2. P1 M0 工程基础：Python/uv、Ruff、pytest、最小 CI 骨架。
+3. P2 并行探索：
+   - M2-A：用隔离副本验证 MMTool CLI 的参数、退出码、输出和回读行为。
+   - M1-A：使用 Figma 制作 GUI POC；用 Mock Service 演示状态、进度、日志、取消和错误。
+4. P3 并行实现：
+   - M2-B：将已验证能力封装为工具注册与 Adapter/QProcess。
+   - M1-B：按通过评审的 Figma POC 实现 PySide6 页面，并通过 Service 接口接入 Mock。
+5. P4 领域与安全基础：M3、M5、M6；补齐资产可信度、只读检查、dry-run。
+6. P5 工作流集成：M4；以真实 Adapter 替换 Mock，未通过 M2-A 的命令不得启用。
+7. P6 微码策略：M7 单独审阅，默认保留。
+8. P7 测试与发布：M8、M9；CI 门禁通过后才考虑发布。
 
 阶段未通过验收，不得进入修改 BIOS 文件或刷写硬件的阶段。
 
 ## 9. 测试总则
 
-- PR 通过格式/静态检查、pytest 和构建检查。
+- PR 通过 Ruff lint/format check、类型检查（若纳入）、pytest 和构建检查。
 - 单元测试使用合成输入与 mock 外部进程。
 - 集成测试使用用户合法持有的 ROM 和自备工具；真实 ROM 不默认上传公开 CI。
 - 不执行真实 BIOS 刷写测试。
@@ -132,11 +142,11 @@ MMTool CLI 帮助文本有静态证据，实际命令行为尚未证实。先做
 | ID | 问题 | 当前处理 |
 |---|---|---|
 | D-01 | Windows 最低版本 | 暂按 Windows 10 22H2+ 设计，实施前确认 |
-| D-02 | MMTool CLI 兼容性 | 未验证，P2 必须先验证 |
+| D-02 | MMTool CLI 兼容性 | 未验证，M2-A 必须先验证 |
 | D-03 | 单路 E5-80 异常 | 默认禁用 |
 | D-04 | 微码删除范围 | 未证实，默认保留 |
 | D-05 | AFUWIN 按钮真实行为 | 未证实，首期不自动化 |
-| D-06 | 打包方案 | PyInstaller / pyside6-deploy 原型比较 |
+| D-06 | 打包方案 | 待 M9 原型比较后决定 |
 | D-07 | PySide6 许可 | 发布前按具体模块和分发方式审查 LGPL/GPL 义务 |
 | D-08 | ROM 测试样本 | 使用授权样本，不未经许可公开分发 |
 
